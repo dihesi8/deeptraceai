@@ -10257,11 +10257,57 @@
           "valueUsd": 1705761.4200000002
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-07T06:41:32.275Z",
+      "totalTvlUsd": 25228777.809210803,
+      "tokens": [
+        {
+          "id": "aaplx",
+          "label": "Tokenized Apple",
+          "symbol": "AAPLx",
+          "totalSupply": 9860.29946004,
+          "price": 230,
+          "valueUsd": 2267868.8758092
+        },
+        {
+          "id": "tslax",
+          "label": "Tokenized Tesla",
+          "symbol": "TSLAx",
+          "totalSupply": 10818.01661,
+          "price": 250,
+          "valueUsd": 2704504.1525000003
+        },
+        {
+          "id": "nvdax",
+          "label": "Tokenized Nvidia",
+          "symbol": "NVDAx",
+          "totalSupply": 142697.25662232,
+          "price": 130,
+          "valueUsd": 18550643.3609016
+        },
+        {
+          "id": "msftx",
+          "label": "Tokenized Microsoft",
+          "symbol": "MSFTx",
+          "totalSupply": 0,
+          "price": 430,
+          "valueUsd": 0
+        },
+        {
+          "id": "amznx",
+          "label": "Tokenized Amazon",
+          "symbol": "AMZNx",
+          "totalSupply": 9220.332,
+          "price": 185,
+          "valueUsd": 1705761.4200000002
+        }
+      ]
     }
   ],
   "latest": {
-    "timestamp": "2026-12-06T19:57:28.101Z",
-    "totalTvlUsd": 24502901.6458907,
+    "timestamp": "2026-12-07T06:41:32.275Z",
+    "totalTvlUsd": 25228777.809210803,
     "tokens": [
       {
         "id": "aaplx",
@@ -10275,17 +10321,17 @@
         "id": "tslax",
         "label": "Tokenized Tesla",
         "symbol": "TSLAx",
-        "totalSupply": 10192.84609,
+        "totalSupply": 10818.01661,
         "price": 250,
-        "valueUsd": 2548211.5225
+        "valueUsd": 2704504.1525000003
       },
       {
         "id": "nvdax",
         "label": "Tokenized Nvidia",
         "symbol": "NVDAx",
-        "totalSupply": 138315.84482755,
+        "totalSupply": 142697.25662232,
         "price": 130,
-        "valueUsd": 17981059.8275815
+        "valueUsd": 18550643.3609016
       },
       {
         "id": "msftx",
@@ -10305,5 +10351,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T19:57:28.101Z"
+  "updatedAt": "2026-12-07T06:41:32.275Z"
 }
