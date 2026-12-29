@@ -12649,35 +12649,81 @@
           "valueUsd": 1524157.80725
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-29T14:39:50.247Z",
+      "totalTvlUsd": 25605632.8295382,
+      "tokens": [
+        {
+          "id": "aaplx",
+          "label": "Tokenized Apple",
+          "symbol": "AAPLx",
+          "totalSupply": 10324.34158896,
+          "price": 230,
+          "valueUsd": 2374598.5654608
+        },
+        {
+          "id": "tslax",
+          "label": "Tokenized Tesla",
+          "symbol": "TSLAx",
+          "totalSupply": 11722.01402,
+          "price": 250,
+          "valueUsd": 2930503.5050000004
+        },
+        {
+          "id": "nvdax",
+          "label": "Tokenized Nvidia",
+          "symbol": "NVDAx",
+          "totalSupply": 144433.63809098,
+          "price": 130,
+          "valueUsd": 18776372.9518274
+        },
+        {
+          "id": "msftx",
+          "label": "Tokenized Microsoft",
+          "symbol": "MSFTx",
+          "totalSupply": 0,
+          "price": 430,
+          "valueUsd": 0
+        },
+        {
+          "id": "amznx",
+          "label": "Tokenized Amazon",
+          "symbol": "AMZNx",
+          "totalSupply": 8238.69085,
+          "price": 185,
+          "valueUsd": 1524157.80725
+        }
+      ]
     }
   ],
   "latest": {
-    "timestamp": "2026-12-29T01:32:30.282Z",
-    "totalTvlUsd": 25556376.9507905,
+    "timestamp": "2026-12-29T14:39:50.247Z",
+    "totalTvlUsd": 25605632.8295382,
     "tokens": [
       {
         "id": "aaplx",
         "label": "Tokenized Apple",
         "symbol": "AAPLx",
-        "totalSupply": 10357.64343939,
+        "totalSupply": 10324.34158896,
         "price": 230,
-        "valueUsd": 2382257.9910597
+        "valueUsd": 2374598.5654608
       },
       {
         "id": "tslax",
         "label": "Tokenized Tesla",
         "symbol": "TSLAx",
-        "totalSupply": 11660.00213,
+        "totalSupply": 11722.01402,
         "price": 250,
-        "valueUsd": 2915000.5325
+        "valueUsd": 2930503.5050000004
       },
       {
         "id": "nvdax",
         "label": "Tokenized Nvidia",
         "symbol": "NVDAx",
-        "totalSupply": 144115.08169216,
+        "totalSupply": 144433.63809098,
         "price": 130,
-        "valueUsd": 18734960.619980797
+        "valueUsd": 18776372.9518274
       },
       {
         "id": "msftx",
@@ -12697,5 +12743,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29T01:32:30.282Z"
+  "updatedAt": "2026-12-29T14:39:50.247Z"
 }
